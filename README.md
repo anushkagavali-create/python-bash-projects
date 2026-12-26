@@ -24,3 +24,6 @@ Run: `bash backup.sh <source_folder>`
 
 ## What I learned
 Functions, loops, file handling, command line arguments and shell scripting.
+
+## Author
+Anushka Gavali
