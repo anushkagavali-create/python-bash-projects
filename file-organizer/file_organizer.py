@@ -24,7 +24,7 @@ def organize(folder):
         return
     moved = 0
     for item in list(folder.iterdir()):
-        if not item.is_file() or item.name == Path(__file__).name:
+        if not item.is_file() or item.name == Path(__file__).name or item.name.startswith("."):
             continue
         target_dir = folder / get_category(item.suffix)
         target_dir.mkdir(exist_ok=True)
@@ -38,4 +38,4 @@ def organize(folder):
     print(f"Done. {moved} file(s) moved.")
 
 if __name__ == "__main__":
-    organize(sys.argv[1] if len(sys.argv) > 1 else ".")
+    organize(sys.argv[1] if len(sys.argv) > 1 else sys.exit("Usage: python3 file_organizer.py <folder>"))
