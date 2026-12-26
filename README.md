@@ -27,3 +27,6 @@ Functions, loops, file handling, command line arguments and shell scripting.
 
 ## Author
 Anushka Gavali
+
+## Example output 
+Screenshots will be added soon.
