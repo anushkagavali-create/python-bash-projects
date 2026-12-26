@@ -1,7 +1,7 @@
 # File Organizer
 
 ## What it does
-Moves files into Images, Documents, Audio, Code or Others folders.
+Moves files into Images, Documents, Videos, Audio, Archives, Code or Others folders.
 
 ## Requirements
 Python 3
