@@ -10,6 +10,7 @@ if [ ! -d "$SRC" ]; then
     exit 1
 fi
 mkdir -p "$DEST"
+case "$(realpath "$DEST")/" in "$(realpath "$SRC")"/*) echo "Error: backup folder is inside source"; exit 1 ;; esac
 tar -czf "$FILE" -C "$(dirname "$SRC")" "$(basename "$SRC")"
 echo "Backup created: $FILE"
 # delete backups older than 7 days
