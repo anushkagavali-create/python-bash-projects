@@ -18,5 +18,9 @@ Run: `python3 log_analyzer.py sample/app.log`
 Creates a timestamped .tar.gz backup and deletes backups older than 7 days.
 Run: `bash backup.sh <source_folder>`
 
+## Requirements
+- Python 3
+- Bash
+
 ## What I learned
 Functions, loops, file handling, command line arguments and shell scripting.
