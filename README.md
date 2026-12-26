@@ -30,3 +30,5 @@ Anushka Gavali
 
 ## Example output 
 Screenshots will be added soon.
+
+Run a script with: python3 script_name.py
