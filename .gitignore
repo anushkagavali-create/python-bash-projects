@@ -1,0 +1,7 @@
+___pycache___/
+*.pyc
+.env
+*.pem
+*.log
+!**/sample/*.log
+*.tar.gz
